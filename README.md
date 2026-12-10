@@ -141,13 +141,11 @@ creatorspace/
 
 1. Clone atau unduh repositori ini.
    ```bash
-   git clone https://github.com/[username]/creatorspace.git
-   cd creatorspace
+   git clone https://github.com/farrelrizkyyy/Tubes_DW-CreatorSpace_Kelompok10.git
+   cd Tubes_DW-CreatorSpace_Kelompok10
    ```
 2. Buka file `index.html` langsung di browser, atau
 3. Jalankan dengan **Live Server** (ekstensi VS Code) agar perubahan langsung terlihat.
-
-> [TODO] Sesuaikan URL repositori dan langkah lain jika ada konfigurasi khusus.
 
 ## Responsivitas dan Pengujian Perangkat
 
