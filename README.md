@@ -3,7 +3,8 @@
 ![Status](https://img.shields.io/badge/status-tugas%20kuliah-blue)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)<img width="1160" height="725" alt="desktop" src="https://github.com/user-attachments/assets/d046d4c8-dd7f-4fda-a7be-6373ed0c9d71" />
+
 
 Website agensi kreatif digital yang menyediakan layanan pembuatan konten dan desain digital. CreatorSpace dibuat sebagai media informasi dan promosi agar calon pelanggan dapat mengenal layanan, melihat hasil karya, mengetahui proses pengerjaan proyek, serta menghubungi tim CreatorSpace dengan mudah.
 
@@ -86,19 +87,22 @@ Screenshot di bawah diambil dari hasil implementasi prototype pada laporan (Gamb
 
 ### Desktop
 
-![Tampilan Desktop](docs/screenshots/desktop.png)
+![Tampilan Desktop] <img width="1160" height="725" alt="desktop" src="https://github.com/user-attachments/assets/2b0f288e-4b1a-4905-ba80-4a8ab9af2e63" />
+
 
 *Gambar 4.1 Hasil Implementasi Website Desktop*
 
 ### Tablet
 
-![Tampilan Tablet](docs/screenshots/tablet.png)
+![Tampilan Tablet]<img width="820" height="1180" alt="tablet" src="https://github.com/user-attachments/assets/4ecf2a94-a9da-4886-babd-3df8137ed05a" />
+
 
 *Gambar 4.2 Hasil Implementasi Website Tablet*
 
 ### Mobile
 
-![Tampilan Mobile](docs/screenshots/mobile.png)
+![Tampilan Mobile] <img width="390" height="844" alt="mobile" src="https://github.com/user-attachments/assets/3c2692b6-e84b-45e8-959c-4f8f7864dffa" />
+
 
 *Gambar 4.3 Hasil Implementasi Website Mobile*
 
