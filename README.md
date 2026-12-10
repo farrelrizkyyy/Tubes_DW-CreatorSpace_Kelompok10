@@ -82,19 +82,25 @@ Halaman Contact memiliki formulir dengan field berikut:
 
 ## Tampilan Website
 
+Screenshot di bawah diambil dari hasil implementasi prototype pada laporan (Gambar 4.1 sampai 4.3).
+
 ### Desktop
 
-> [TODO] Ganti placeholder dengan screenshot asli dari folder `docs/screenshots/`.
-
 ![Tampilan Desktop](docs/screenshots/desktop.png)
+
+*Gambar 4.1 Hasil Implementasi Website Desktop*
 
 ### Tablet
 
 ![Tampilan Tablet](docs/screenshots/tablet.png)
 
+*Gambar 4.2 Hasil Implementasi Website Tablet*
+
 ### Mobile
 
 ![Tampilan Mobile](docs/screenshots/mobile.png)
+
+*Gambar 4.3 Hasil Implementasi Website Mobile*
 
 ## Teknologi yang Digunakan
 
