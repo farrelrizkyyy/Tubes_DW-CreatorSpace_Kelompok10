@@ -113,28 +113,27 @@ Screenshot di bawah diambil dari hasil implementasi prototype pada laporan (Gamb
 | HTML5 | Struktur halaman |
 | CSS3 (Custom CSS) | Gaya dan tata letak kustom |
 | Bootstrap 5 | Framework CSS untuk grid dan komponen responsif |
-
-> [TODO] Jika ada JavaScript (misalnya untuk navbar atau validasi form), tambahkan di tabel ini.
+| JavaScript | Interaksi antarmuka, filter portofolio, galeri, dan formulir |
 
 ## Struktur Folder
 
-Struktur berikut adalah contoh dan perlu disesuaikan dengan kode proyek yang sebenarnya:
-
 ```
 creatorspace/
-├── index.html          # Halaman Beranda (Home)
-├── portfolio.html      # Halaman Portfolio
-├── layanan.html        # Halaman Services
-├── proses.html         # Halaman Process
-├── tim.html            # Halaman Team
-├── kontak.html         # Halaman Contact
+├── index.html
+├── portofolio.html
+├── layanan.html
+├── proses.html
+├── tim.html
+├── kontak.html
+├── proyek-*.html
+├── assets/
 ├── css/
-│   ├── bootstrap.min.css
-│   └── style.css       # Custom CSS
-├── js/                 # [TODO] Jika ada script tambahan
-├── images/             # Aset gambar dan hasil karya
-└── docs/
-    └── screenshots/    # Screenshot desktop, tablet, mobile
+│   └── style.css
+├── js/
+│   └── main.js
+├── screenshots/
+├── PPT/
+└── Wireframe/
 ```
 
 ## Cara Menjalankan Proyek
